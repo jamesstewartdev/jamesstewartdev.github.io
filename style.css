@@ -4,7 +4,7 @@
 html{scroll-behavior:smooth;scroll-padding-top:5rem}
 body{margin:0;background:var(--bg);color:var(--ink);font:1.0625rem/1.6 "Segoe UI Variable Text","Segoe UI",system-ui,-apple-system,"Helvetica Neue",sans-serif}
 .wrap{max-width:70rem;margin:0 auto;padding-inline:1.25rem}
-img{display:block;max-width:100%;height:auto;border-radius:.5rem}
+img{display:block;max-width:100%;height:auto;border-radius:.5rem;pointer-events:none;-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}
 a{color:var(--accent);text-underline-offset:.2em}
 a:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:.2rem}
 h1,h2,h3,h4,p,ul,ol,dl,dd,figure{margin:0}
