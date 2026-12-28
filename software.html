@@ -14,7 +14,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#eef1ec">
 <link rel="icon" href="img/icon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="style.css?5">
+<link rel="stylesheet" href="style.css?6">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -22,7 +22,7 @@
   <div class="wrap bar">
     <a class="name" href="index.html">James Stewart</a>
     <nav aria-label="Main">
-      <a href="index.html#games">Games</a><a href="software.html">Software</a><a href="index.html#mods">Mods</a><a href="index.html#ai">AI</a><a href="index.html#skills">Skills</a><a href="index.html#contact">Contact</a>
+      <a href="index.html#games">Games</a><a href="software.html">Software</a><a href="index.html#mods">Mods</a><a href="index.html#skills">Skills</a><a href="index.html#contact">Contact</a>
     </nav>
   </div>
 </header>
@@ -30,17 +30,17 @@
 <main id="main">
 <section class="wrap">
   <h1>Software and scripts</h1>
-  <p class="lead">27 tools, from small scripts to full apps. Most began as fixes for my own problems. I set the requirements, orchestrate the build and check the quality. AI agents write much of the code.</p>
-  <h2 class="group">AI agents and assistants</h2>
+  <p class="lead">27 tools, from small scripts to full apps. Most began as fixes for my own problems.</p>
+  <h2 class="group">Assistants and search</h2>
   <dl class="scripts">
-    <div><dt>Tool-using AI assistant<span>Python, SQLite, OpenRouter</span></dt><dd>Runs an LLM tool-calling loop over 65 tools that read and control other local apps through their APIs. Read tools run on their own, and any tool that changes something waits for approval. Keeps long-term memory in SQLite.</dd></div>
-    <div><dt>Autonomous research agent<span>Python, Docker, ntfy</span></dt><dd>Works through a question queue: retrieves passages from local sources, writes a cited Markdown report and proposes follow-up questions. A person approves each follow-up. Apps share an append-only event log in SQLite.</dd></div>
-    <div><dt>AI research pipeline<span>JavaScript, Claude Code</span></dt><dd>Runs nine agents over three rounds. In each round, one proposes ideas, the next tries to disprove them against sources, and the last updates the report. Later rounds learn from earlier ones.</dd></div>
+    <div><dt>Desktop assistant<span>Python, SQLite, OpenRouter</span></dt><dd>Runs an LLM tool-calling loop over 65 tools that read and control other local apps through their APIs. Read tools run on their own, and any tool that changes something waits for approval. Keeps long-term memory in SQLite.</dd></div>
+    <div><dt>Research queue<span>Python, Docker, ntfy</span></dt><dd>Works through a question queue: retrieves passages from local sources, writes a cited Markdown report and proposes follow-up questions. A person approves each follow-up. Apps share an append-only event log in SQLite.</dd></div>
+    <div><dt>Idea testing pipeline<span>JavaScript, Claude Code</span></dt><dd>Runs in three rounds. Each round proposes ideas, tries to disprove them against sources, then updates the report. Later rounds learn from earlier ones.</dd></div>
     <div><dt>Player simulation<span>Python, Claude Code</span></dt><dd>Models 1,000 first-time players of different types going through a game's opening, then estimates where they quit. The method was checked against real player data from a live game.</dd></div>
     <div><dt>Semantic note search<span>Python, FastAPI, FAISS</span></dt><dd>Splits notes and files into chunks, embeds them with sentence-transformers and answers questions using the closest matches.</dd></div>
     <div><dt>Local knowledge base<span>Python, ChromaDB, Ollama</span></dt><dd>Command-line retrieval tool that indexes folders of text into a vector database and answers with a hosted or local model.</dd></div>
     <div><dt>Concept graph<span>Python, FastAPI, NetworkX</span></dt><dd>Turns ideas into a graph using embeddings, then finds clusters and central ideas with community detection and centrality.</dd></div>
-    <div><dt>Agent orchestrator<span>Python</span></dt><dd>Early prototype that splits a goal into tasks and routes them through planner, taskmaster and orchestrator modules.</dd></div>
+    <div><dt>Task planner<span>Python</span></dt><dd>Early prototype that splits a goal into tasks and routes them through planning and tracking modules.</dd></div>
   </dl>
   <h2 class="group">Data and research</h2>
   <dl class="scripts">
