@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Switchback Motor Works</title>
+<meta name="description" content="Demo auto repair website: a price finder and drop-off booking.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lobster&family=Saira+Condensed:wght@500;700;800&family=Saira:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--teal:#0b7f86;--deep:#07454c;--red:#e23b2e;--mint:#c9efe6;--ink:#0d2a2e}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.55 Saira,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Saira Condensed",Impact,sans-serif;font-weight:800;line-height:1.02;margin:0}h1{font-size:clamp(42px,6.4vw,74px)}h2{font-size:clamp(34px,4.4vw,50px)}p{margin:0;max-width:60ch}
+.demo{background:var(--ink);color:#fff;text-align:center;font-size:14px;padding:8px 16px}
+nav{background:var(--teal);color:#fff;display:flex;flex-wrap:wrap;gap:4px 24px;align-items:center;padding:12px max(5vw,16px)}nav b{font:400 26px Lobster,cursive;margin-right:auto}nav a{color:#fff;text-decoration:none;font-weight:600;padding:10px 0}nav a:hover{text-decoration:underline}
+.hero{background:var(--teal);color:#fff}.hero .in{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.2fr);gap:28px;align-items:end;max-width:1240px;margin:auto;padding:clamp(20px,3vw,40px) max(5vw,16px) 0}.hero p{margin:16px 0 24px;font-size:19px}.hero .t{padding-bottom:clamp(20px,4vw,56px)}.hero svg{display:block;width:100%;height:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;border-radius:8px;background:var(--red);background:#cf2f23;color:#fff;font:600 17px Saira,sans-serif;text-decoration:none;border:0;cursor:pointer}.btn.w{background:#fff;color:var(--deep)}.row{display:flex;flex-wrap:wrap;gap:12px}
+.band{padding:clamp(40px,5vw,76px) max(5vw,16px)}.in{max-width:1180px;margin:auto}
+.find{background:var(--mint)}.find .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:36px}.pick{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.pick button,.slots button{min-height:48px;padding:0 18px;border:2px solid var(--deep);border-radius:8px;background:#fff;color:var(--deep);font:600 16px Saira,sans-serif;cursor:pointer}[aria-pressed=true]{background:var(--deep)!important;color:#fff!important}
+.tag{background:#fff;border-radius:10px;padding:26px;align-self:center}.tag strong{display:block;font:800 clamp(44px,6vw,64px)/1 "Saira Condensed",sans-serif;color:#cf2f23;margin:4px 0 10px}
+.book{background:#fff}.slots{display:grid;grid-template-columns:repeat(auto-fill,minmax(128px,1fr));gap:10px;margin:14px 0 26px}.slots button{padding:8px}
+label{display:grid;gap:6px;font-weight:600}input{font:16px Saira,sans-serif;min-height:48px;border:2px solid var(--deep);border-radius:8px;padding:10px 12px;width:100%;background:#fff;color:var(--ink)}.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;margin-bottom:18px}
+#done{margin-top:16px;font-weight:600;background:var(--mint);border-radius:8px;padding:14px 16px}#done:empty{display:none}
+.info{background:var(--deep);color:#fff}.info .in{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:32px}.info p{margin-top:10px}
+footer{padding:24px max(5vw,16px) 90px;text-align:center;font-size:15px}.bar{display:none}:focus-visible{outline:3px solid #ffb300;outline-offset:3px}
+@media(max-width:760px){nav b{flex-basis:100%}.hero .in,.find .in{grid-template-columns:minmax(0,1fr)}.hero .t{padding-bottom:0}.bar{display:grid;grid-template-columns:1fr 1fr;position:fixed;inset:auto 0 0;z-index:9}.bar a{padding:16px;text-align:center;font-weight:600;color:#fff;background:#cf2f23;text-decoration:none}.bar a+a{background:var(--ink)}}
+</style></head><body>
+<div class="demo">Demo website. This shop, its prices and its phone number are made up.</div>
+<nav><b>Switchback Motor Works</b><a href="#price">Prices</a><a href="#book">Book a drop-off</a></nav>
+<header class="hero"><div class="in"><div class="t"><h1>Straight answers. Fixed trucks.</h1><p>We show you the worn part and the price before we turn a wrench.</p><div class="row"><a class="btn" href="#book">Book a drop-off</a><a class="btn w" href="tel:+19315550188">Call (931) 555-0188</a></div></div>
+<svg viewBox="0 0 700 440" role="img" aria-label="A red pickup truck raised on a shop lift with a mechanic's lamp below">
+<defs><linearGradient id="b" x2="0" y2="1"><stop stop-color="#ff6a55"/><stop offset="1" stop-color="#c12a1f"/></linearGradient><linearGradient id="l" x2="0" y2="1"><stop stop-color="#fff2b0" stop-opacity=".85"/><stop offset="1" stop-color="#fff2b0" stop-opacity="0"/></linearGradient></defs>
+<path d="M20 440V96L350 20l330 76v344z" fill="#07454c"/><path d="M60 440V126L350 60l290 66v314z" fill="#0d6067"/><g stroke="#07454c" stroke-width="3" opacity=".6"><path d="M60 180h580M60 240h580M60 300h580M60 360h580"/></g>
+<path d="M340 58h20v26h-20z" fill="#e8f4f2"/><path d="M290 84h120l22 24H268z" fill="#ffd54d"/><path d="M268 108h164l110 180H158z" fill="url(#l)"/>
+<g fill="#b9d8d6"><path d="M120 130h26v290h-26zM554 130h26v290h-26z"/></g><g fill="#83b1b0"><path d="M138 130h8v290h-8zM572 130h8v290h-8z"/></g><path d="M146 296h118v12H146zM436 296h118v12H436z" fill="#ffd54d"/><path d="M106 412h54v14h-54zM540 412h54v14h-54z" fill="#e8f4f2"/>
+<g><path d="M176 220h118l34-58h88q14 0 20 12l20 46 54 12q14 4 14 20v28H176z" fill="url(#b)"/><path d="M176 258h348v22H176z" fill="#93190f"/><path d="M176 214h128v12H176z" fill="#ff9a88"/><path d="M338 174h34v46h-60zM382 174h32q8 0 11 7l16 39h-59z" fill="#d5f3f5"/><path d="M346 174h14l-26 46h-14z" fill="#fff" opacity=".7"/><path d="M376 220v50" stroke="#93190f" stroke-width="3"/><path d="M386 232h16v5h-16z" fill="#fff"/><circle cx="512" cy="248" r="9" fill="#fff2b0"/><path d="M168 236h10v18h-10z" fill="#ffd54d"/><path d="M518 262h16v14h-16zM162 262h16v14h-16z" fill="#e8f4f2"/>
+<g fill="#132226"><circle cx="234" cy="284" r="32"/><circle cx="462" cy="284" r="32"/></g><g fill="#c7dcdc"><circle cx="234" cy="284" r="16"/><circle cx="462" cy="284" r="16"/></g><g fill="#132226"><circle cx="234" cy="284" r="5"/><circle cx="462" cy="284" r="5"/></g></g>
+<path d="M0 420h700v20H0z" fill="#052f34"/><path d="M270 372h130v48H270z" fill="#c12a1f"/><path d="M270 372h130v8H270z" fill="#ff8a78"/><path d="M270 394h130v3H270z" fill="#7d150c"/><path d="M322 385h26v4h-26zM322 406h26v4h-26z" fill="#fff"/><path d="M286 372l-8-26 10-3 9 29zM372 372v-24a10 10 0 1 1 9 0v24z" fill="#c7dcdc"/><circle cx="376" cy="340" r="5" fill="#0d6067"/></svg></div></header>
+<main><section class="find band" id="price"><div class="in"><div><h2>What does it usually cost?</h2><p style="margin-top:12px">Pick a job. We'll confirm the exact price once we've seen your vehicle.</p><div class="pick" id="pick"></div></div><div class="tag" aria-live="polite"><span id="jn"></span><strong id="jp"></strong><p id="jd"></p></div></div></section>
+<section class="book band" id="book"><div class="in"><h2>Book a drop-off</h2><p style="margin:12px 0 20px">Choose a day, then a time. Bring the keys and we'll take it from there.</p><h3 id="dl">Day</h3><div class="slots" id="days" aria-labelledby="dl"></div><h3 id="tl">Time</h3><div class="slots" id="times" aria-labelledby="tl"></div>
+<form id="f"><div class="two"><label>Your name<input id="nm" required autocomplete="off"></label><label>Phone<input id="ph" type="tel" required autocomplete="off"></label><label>Year, make and model<input id="vh" placeholder="2014 Ford F-150"></label></div><button class="btn">Request this time</button><div id="done" role="status"></div></form></div></section>
+<section class="info band"><div class="in"><div><h2>Hours</h2><p>Monday to Friday, 7:30 AM to 5 PM<br>Closed weekends</p></div><div><h2>Shop</h2><p>200 Example Road<br>Key drop box by the office door</p></div><div><h2>Broken down?</h2><p>Call first. We'll tell you if it's safe to drive.</p></div></div></section></main>
+<footer>Switchback Motor Works is a made-up business, used to show what an auto shop's website can do.</footer>
+<div class="bar"><a href="tel:+19315550188">Call</a><a href="#book">Book</a></div>
+<script>{
+const J=[["Oil change","$49 to $79","Oil, filter and a quick look at belts, brakes and tires."],["Brake pads","$180 to $320","Per axle. Rotors are extra if yours are worn too thin."],["Battery","$160 to $260","Tested first, so you don't buy one you don't need."],["Check engine light","$85","We read the codes and test the likely cause. It comes off the bill if we do the repair."],["AC not cold","$95 to $240","Leak check and recharge. We call before replacing any part."],["Something else","Call us","Tell us the noise, the smell or the light. We've heard stranger."]];
+const T=["7:30 AM","8:30 AM","10:00 AM","1:00 PM","2:30 PM"],$=s=>document.querySelector(s);let day,time;
+const group=(el,items,on,first)=>{el.innerHTML="";items.forEach((x,i)=>{const b=document.createElement("button");b.type="button";b.textContent=x;b.setAttribute("aria-pressed",i===first);b.onclick=()=>{el.querySelectorAll("button").forEach(z=>z.setAttribute("aria-pressed",z===b));on(i,x)};el.append(b)});if(first!=null)on(first,items[first])};
+group($("#pick"),J.map(j=>j[0]),i=>{$("#jn").textContent=J[i][0]+", sample price";$("#jp").textContent=J[i][1];$("#jd").textContent=J[i][2]},0);
+const days=[];const d=new Date();while(days.length<5){d.setDate(d.getDate()+1);if(d.getDay()%6&&!["0-1","11-25"].includes(d.getMonth()+"-"+d.getDate()))days.push(d.toLocaleDateString("en-US",{weekday:"short",month:"short",day:"numeric"}))}
+group($("#days"),days,(i,x)=>day=x,0);group($("#times"),T,(i,x)=>time=x,0);
+$("#f").onsubmit=e=>{e.preventDefault();$("#done").textContent=`You picked ${day} at ${time}. This is a demo, so nothing was sent. On a real site, the shop gets it by email.`};
+}</script></body></html>

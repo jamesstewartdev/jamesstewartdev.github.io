@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hickory Row Home Repair</title>
+<meta name="description" content="Demo contractor website: services, a drag-to-compare porch repair and a free estimate request.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@112,800&family=Archivo:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--sky:#8fd0f5;--ink:#10273a;--barn:#c8321f;--grass:#4e9a3b;--paper:#fff}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.55 Archivo,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-weight:800;font-stretch:112%;line-height:1.05;margin:0;letter-spacing:-.015em}h1{font-size:clamp(36px,5.6vw,62px)}h2{font-size:clamp(28px,3.8vw,42px)}h3{margin:0 0 4px;font-size:20px}p{margin:0;max-width:62ch}
+.demo{background:var(--ink);color:#fff;text-align:center;font-size:14px;padding:8px 16px}
+nav{background:var(--sky);display:flex;flex-wrap:wrap;gap:4px 24px;align-items:center;padding:12px max(5vw,16px)}nav b{margin-right:auto;font-size:20px;font-weight:800}nav a{color:inherit;text-decoration:none;font-weight:600;padding:10px 0}nav a:hover{text-decoration:underline}
+.hero{background:linear-gradient(var(--sky),#d9f0fc)}.hero .t{max-width:1180px;margin:auto;padding:clamp(20px,3vw,44px) max(5vw,16px) 0}.hero p{margin:16px 0 22px;font-size:19px}
+.hero svg{display:block;width:100%;height:clamp(230px,34vw,430px);margin-top:12px}
+.btn{display:inline-flex;align-items:center;min-height:50px;padding:0 24px;border-radius:6px;background:var(--barn);color:#fff;font:600 17px Archivo,sans-serif;text-decoration:none;border:0;cursor:pointer}.btn.w{background:#fff;color:var(--ink)}.row{display:flex;flex-wrap:wrap;gap:12px}
+.band{padding:clamp(40px,5vw,76px) max(5vw,16px)}.in{max-width:1180px;margin:auto}
+.jobs{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:30px 44px;margin-top:30px}.jobs svg{width:64px;height:64px;display:block;margin-bottom:12px}
+.cmp{background:var(--ink);color:#fff}.cmp .in{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.4fr);gap:36px;align-items:center}
+.ba{position:relative;border-radius:8px;overflow:hidden;background:#cfe9f8}.ba svg{display:block;width:100%;height:auto}.ba .a{position:absolute;inset:0;clip-path:inset(0 0 0 var(--x,50%))}.ba i{position:absolute;top:0;bottom:0;left:var(--x,50%);width:4px;margin-left:-2px;background:#fff}
+input[type=range]{width:100%;height:44px;accent-color:var(--barn);margin-top:10px}.tags{display:flex;justify-content:space-between;font-weight:600}
+.est{background:#ffe08a}.est .in{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:40px}form{display:grid;gap:14px}label{font-weight:600;display:grid;gap:6px}input:not([type=range]),select,textarea{font:16px Archivo,sans-serif;min-height:48px;padding:10px 12px;border:2px solid var(--ink);border-radius:6px;background:#fff;color:var(--ink);width:100%}ol{padding-left:22px;margin:18px 0 0}li{margin-bottom:8px}
+#ok{background:#fff;padding:14px 16px;border-radius:6px;font-weight:600}#ok:empty{display:none}
+footer{background:#2f6a22;color:#fff;padding:26px max(5vw,16px) 90px;text-align:center;font-size:15px}.bar{display:none}:focus-visible{outline:3px solid #0b57d0;outline-offset:3px}
+@media(max-width:760px){nav b{flex-basis:100%}.cmp .in,.est .in{grid-template-columns:minmax(0,1fr)}.bar{display:grid;grid-template-columns:1fr 1fr;position:fixed;inset:auto 0 0;z-index:9}.bar a{padding:16px;text-align:center;font-weight:600;color:#fff;background:var(--barn);text-decoration:none}.bar a+a{background:var(--ink)}}
+</style></head><body>
+<div class="demo">Demo website. This company, its jobs and its phone number are made up.</div>
+<nav><b>Hickory Row Home Repair</b><a href="#work">What we fix</a><a href="#porch">Recent job</a><a href="#est">Free estimate</a></nav>
+<header class="hero"><div class="t"><h1>Roofs, porches and the thing you keep meaning to fix</h1><p>Small jobs welcome. You get a written price before any work starts.</p><div class="row"><a class="btn" href="#est">Get a free estimate</a><a class="btn w" href="tel:+19315550167">Call (931) 555-0167</a></div></div>
+<svg viewBox="0 0 1200 430" preserveAspectRatio="xMidYMax slice" role="img" aria-label="A white farmhouse with a red roof, a ladder and a worker's truck">
+<defs><linearGradient id="r" x2="0" y2="1"><stop stop-color="#e04a34"/><stop offset="1" stop-color="#a92716"/></linearGradient><linearGradient id="g" x2="0" y2="1"><stop stop-color="#6db553"/><stop offset="1" stop-color="#2f6a22"/></linearGradient></defs>
+<circle cx="980" cy="80" r="46" fill="#fff3b8"/><g fill="#fff"><ellipse cx="210" cy="78" rx="80" ry="22"/><ellipse cx="250" cy="60" rx="50" ry="26"/><ellipse cx="800" cy="50" rx="66" ry="17"/></g>
+<path d="M0 270Q220 170 470 250T900 220T1200 260V430H0Z" fill="#a9d6b0"/><path d="M0 320Q300 240 640 310T1200 290V430H0Z" fill="#7dbd78"/><path d="M0 366Q400 330 800 360T1200 350V430H0Z" fill="url(#g)"/>
+<g><path d="M930 350V230h12v120z" fill="#6b4a33"/><circle cx="936" cy="205" r="62" fill="#3f8c3a"/><path d="M936 267a62 62 0 0 0 55-92q-8 60-90 82 16 10 35 10z" fill="#2c6b2b"/></g>
+<path d="M430 372V206h330v166z" fill="#fff"/><path d="M680 206h80v166h-80z" fill="#d7e3ec"/><g stroke="#e3ebf1" stroke-width="2"><path d="M430 232h330M430 258h330M430 284h330M430 310h330M430 336h330"/></g>
+<path d="M400 214L500 96h200l92 118z" fill="url(#r)"/><path d="M500 96h200l6 9H492z" fill="#f27a63"/><g stroke="#8c1f10" stroke-width="2" opacity=".5"><path d="M480 122h240M460 146h278M440 170h318M420 193h354"/></g>
+<path d="M650 60h34v60h-34z" fill="#8a4a3a"/><path d="M672 60h12v60h-12z" fill="#6a3527"/>
+<path d="M396 292h398l22 26H376z" fill="#a92716"/><path d="M396 292h398l5 6H391z" fill="#e8604a"/><g fill="#fff"><path d="M392 318h12v56h-12zM500 318h12v56h-12zM676 318h12v56h-12zM786 318h12v56h-12z"/></g><path d="M380 372h432v10H380z" fill="#b9cbd8"/>
+<path d="M566 318h48v54h-48z" fill="#1f5f86"/><circle cx="606" cy="346" r="3" fill="#ffe08a"/><g fill="#5fa9d2" stroke="#10273a" stroke-width="3"><path d="M452 228h40v42h-40zM574 228h40v42h-40zM692 228h40v42h-40z"/></g><path d="M472 228v42M594 228v42M712 228v42" stroke="#10273a" stroke-width="3"/>
+<g stroke="#e2a12b" stroke-width="7" stroke-linecap="round"><path d="M338 382L436 176M366 384L464 182"/><path d="M349 360l28 2M362 332l28 2M375 304l28 2M388 276l28 2M401 248l28 2M414 220l28 2" stroke-width="5"/></g>
+<ellipse cx="226" cy="394" rx="136" ry="9" fill="#10273a" opacity=".25"/><path d="M100 334h110l20-42h62q10 0 14 10l14 34 22 6q8 3 8 12v26H100z" fill="#1b77b0"/><path d="M100 356h250v24H100z" fill="#115580"/><path d="M238 300h46l12 32h-74z" fill="#d9f0fc"/><path d="M96 322h116v12H96z" fill="#0f486e"/><path d="M104 316l100-10 2 7-100 11z" fill="#d9a35b"/><circle cx="342" cy="354" r="6" fill="#fff3b8"/><g fill="#17222b"><circle cx="150" cy="380" r="24"/><circle cx="304" cy="380" r="24"/></g><g fill="#c7d2da"><circle cx="150" cy="380" r="10"/><circle cx="304" cy="380" r="10"/></g></svg></header>
+<main><section class="band" id="work"><div class="in"><h2>What we fix</h2><div class="jobs" id="jobs"></div></div></section>
+<section class="cmp band" id="porch"><div class="in"><div><h2>Three rotten posts, one weekend</h2><p style="margin-top:14px">Drag the slider to see the porch before and after. Sites like this can use the owner's own job photos here.</p></div>
+<div><div class="ba" id="ba"><svg viewBox="0 0 640 360" role="img" aria-label="Porch before and after repair" id="b4"></svg><svg class="a" viewBox="0 0 640 360" aria-hidden="true" id="af"></svg><i></i></div><input type="range" id="sl" min="0" max="100" value="50" aria-label="Compare before and after"><div class="tags"><span>Before</span><span>After</span></div></div></div></section>
+<section class="est band" id="est"><div class="in"><div><h2>Free estimate, in writing</h2><ol><li>Tell us what's wrong.</li><li>We call to set a time to look at it.</li><li>You get a price on paper. No work starts until you say yes.</li></ol></div>
+<form id="f"><label>Your name<input id="nm" required autocomplete="off"></label><label>Phone<input id="ph" type="tel" required autocomplete="off" placeholder="(931) 555-0100"></label><label>What needs fixing?<select id="jb"></select></label><label>Tell us more<textarea id="ms" rows="3"></textarea></label><button class="btn">Ask for an estimate</button><div id="ok" role="status"></div></form></div></section></main>
+<footer>Hickory Row Home Repair is a made-up business, used to show what a contractor's website can do.</footer>
+<div class="bar"><a href="tel:+19315550167">Call</a><a href="#est">Free estimate</a></div>
+<script>{
+const J=[["Roof leaks","Missing shingles, flashing and small patches.",'<path d="M6 34L32 10l26 24" fill="none" stroke="#c8321f" stroke-width="8" stroke-linejoin="round"/><path d="M14 34v22h36V34L32 18z" fill="#8fd0f5"/><path d="M32 32q9 11 0 16-9-5 0-16z" fill="#10273a"/>'],
+["Porches and steps","Rotten posts, loose rails and wobbly steps.",'<path d="M6 48h16V36h16V24h20v32H6z" fill="#ffc94d"/><path d="M6 48h16V36h16V24h20v5H43v12H27v12H6z" fill="#c8321f"/>'],
+["Doors and windows","Sticking, drafty or broken, fixed or replaced.",'<path d="M16 6h32v52H16z" fill="#1b77b0"/><path d="M22 12h20v18H22z" fill="#d9f0fc"/><circle cx="42" cy="38" r="3" fill="#ffe08a"/>'],
+["Drywall and paint","Holes, cracks and water stains gone.",'<path d="M8 10h40v14H8z" fill="#c8321f"/><path d="M48 14h8v18H34v8" fill="none" stroke="#10273a" stroke-width="5"/><path d="M30 40h8v18h-8z" fill="#ffc94d"/>'],
+["Fences and gates","Leaning posts and gates that drag.",'<path d="M8 20l6-8 6 8v36H8zM26 20l6-8 6 8v36H26zM44 20l6-8 6 8v36H44z" fill="#4e9a3b"/><path d="M4 28h56v6H4zM4 44h56v6H4z" fill="#2f6a22"/>'],
+["The odd job list","Send the whole list. We'll price it together.",'<path d="M12 6h40v52H12z" fill="#ffe08a"/><path d="M20 20l4 4 7-8M20 38l4 4 7-8" fill="none" stroke="#c8321f" stroke-width="4"/><path d="M36 22h10M36 40h10" stroke="#10273a" stroke-width="4"/>']];
+const $=s=>document.querySelector(s);
+$("#jobs").innerHTML=J.map(([a,b,c])=>`<div><svg viewBox="0 0 64 64" aria-hidden="true">${c}</svg><h3>${a}</h3><p>${b}</p></div>`).join("");
+$("#jb").innerHTML=J.map(j=>`<option>${j[0]}</option>`).join("");
+const porch=n=>`<path d="M0 0h640v360H0z" fill="${n?"#a8dcf7":"#b9c9d1"}"/><path d="M60 70h520v200H60z" fill="${n?"#fff":"#d9d3c4"}"/><path d="M280 120h80v150h-80z" fill="${n?"#1b77b0":"#6f6a5e"}"/><path d="M110 120h110v80H110zM420 120h110v80H420z" fill="${n?"#5fa9d2":"#7b8a91"}" stroke="${n?"#fff":"#aaa391"}" stroke-width="8"/><path d="M30 40h580l24 40H6z" fill="${n?"#c8321f":"#85594c"}"/><path d="M20 270h600v26H20z" fill="${n?"#d9a35b":"#8b7a63"}"/><path d="M0 296h640v64H0z" fill="${n?"#4e9a3b":"#77825a"}"/>`+[60,230,395,566].map((x,i)=>n?`<path d="M${x} 80h18v190h-18z" fill="#fff"/><path d="M${x+12} 80h6v190h-6z" fill="#cddbe5"/>`:`<path d="M${x} 80h18v190h-18z" fill="#b5a78e" transform="rotate(${[0,5,-6,3][i]} ${x} 80)"/>${i?`<path d="M${x-2} 232l24 6-4 34h-18z" fill="#4a3a2b" transform="rotate(${[0,5,-6,3][i]} ${x} 80)"/>`:""}`).join("")+(n?`<path d="M78 206h202v10H78zM360 206h206v10H360z" fill="#fff"/><path d="M96 340q12-40 24 0zM500 340q12-40 24 0z" fill="#ffc94d"/>`:`<path d="M78 210l150 16-2 10-150-16z" fill="#a4967d"/><path d="M300 270h60l-8 20h-46z" fill="#3a2f25"/>`);
+$("#b4").innerHTML=porch(0);$("#af").innerHTML=porch(1);
+$("#sl").oninput=e=>$("#ba").style.setProperty("--x",e.target.value+"%");
+$("#f").onsubmit=e=>{e.preventDefault();$("#ok").textContent="This is a demo, so nothing was sent. On a real site, the owner gets this by email right away."};
+}</script></body></html>

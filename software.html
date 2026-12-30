@@ -4,33 +4,30 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Software · James Stewart</title>
-<meta name="description" content="Every Python tool, app and script James Stewart has built, with how each one works.">
+<meta name="description" content="28 tools by James Stewart, from small scripts to full apps, and how each one works.">
 <link rel="canonical" href="https://jamesstewartdev.github.io/software.html">
-<meta property="og:type" content="profile">
+<meta property="og:type" content="website">
 <meta property="og:title" content="Software · James Stewart">
-<meta property="og:description" content="Every tool and script, and how each one works.">
+<meta property="og:description" content="28 tools by James Stewart, from small scripts to full apps, and how each one works.">
 <meta property="og:url" content="https://jamesstewartdev.github.io/software.html">
 <meta property="og:image" content="https://jamesstewartdev.github.io/img/share.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#eef1ec">
+<meta name="theme-color" content="#2a1720">
 <link rel="icon" href="img/icon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="style.css?6">
+<link rel="preload" href="fonts/Gabarito.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css?7">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header class="top">
-  <div class="wrap bar">
-    <a class="name" href="index.html">James Stewart</a>
-    <nav aria-label="Main">
-      <a href="index.html#games">Games</a><a href="software.html">Software</a><a href="index.html#mods">Mods</a><a href="index.html#skills">Skills</a><a href="index.html#contact">Contact</a>
-    </nav>
-  </div>
-</header>
-
+<header class="top"><div class="wrap bar">
+  <a class="name" href="index.html">James Stewart</a>
+  <nav aria-label="Main"><a href="index.html#services">Services</a><a href="index.html#games">Games</a><a href="index.html#websites">Websites</a><a href="index.html#software">Software</a><a href="index.html#skills">Skills</a><a href="index.html#about">About</a></nav>
+  <a class="btn small" href="index.html#contact">Get in touch</a>
+</div></header>
 <main id="main">
 <section class="wrap">
   <h1>Software and scripts</h1>
-  <p class="lead">27 tools, from small scripts to full apps. Most began as fixes for my own problems.</p>
+  <p class="lead">28 tools, from small scripts to full apps. Most began as fixes for my own problems.</p>
   <h2 class="group">Assistants and search</h2>
   <dl class="scripts">
     <div><dt>Desktop assistant<span>Python, SQLite, OpenRouter</span></dt><dd>Runs an LLM tool-calling loop over 65 tools that read and control other local apps through their APIs. Read tools run on their own, and any tool that changes something waits for approval. Keeps long-term memory in SQLite.</dd></div>
@@ -54,7 +51,8 @@
   </dl>
   <h2 class="group">Apps and automation</h2>
   <dl class="scripts">
-    <div><dt>ClipLog<span>Python, pystray, pyperclip</span></dt><dd>System tray app that polls the clipboard on a background thread, skips repeats and appends each entry to a JSONL log. Recent items can be copied back from the tray menu, and it can start with Windows.</dd></div>
+    <div><dt>Gambit Gym <span>JavaScript, Node.js, Stockfish</span></dt><dd>Chess coach that runs in the browser with no build step. Reviews your own games with Stockfish, turns repeated mistakes into drills, and plays a bot modeled on the opponents you really face. Includes a test suite and phone access over home Wi-Fi with a secret link.</dd></div>
+<div><dt>ClipLog<span>Python, pystray, pyperclip</span></dt><dd>System tray app that polls the clipboard on a background thread, skips repeats and appends each entry to a JSONL log. Recent items can be copied back from the tray menu, and it can start with Windows.</dd></div>
     <div><dt>Access gateway<span>Python standard library</span></dt><dd>Reverse proxy that puts one login in front of several web apps. Uses scrypt password hashes, single-use TOTP codes, constant-time checks and lockouts that double after repeated failures.</dd></div>
     <div><dt>Transaction and cash-flow tracker<span>Python, SQLite, Plaid API</span></dt><dd>Syncs transactions with cursor-based updates, detects recurring charges and projects the balance forward from expected income and bills.</dd></div>
     <div><dt>Email classifier<span>Python, Gmail API, OAuth</span></dt><dd>Sorts messages into groups such as bills, receipts and shipping with rules plus an LLM pass, then builds a daily digest. Read-only by design.</dd></div>
@@ -72,6 +70,7 @@
   </dl>
 </section>
 </main>
-<footer class="wrap foot">© 2026 James Stewart · <a href="index.html">Back to home</a></footer>
+<footer class="foot"><div class="wrap"><p>© 2026 James Stewart. Every capybara here is drawn in code.</p><button type="button" class="motion" aria-pressed="false">Pause animations</button></div></footer>
+<script type="module" src="site.js?7"></script>
 </body>
 </html>
