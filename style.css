@@ -68,6 +68,7 @@ nav a:hover,nav a.now{color:#fff;border-color:var(--orange)}
 .feature.flip{grid-template-columns:minmax(0,1fr) minmax(0,1.4fr)}.feature.flip>video{order:2}
 .feature h3{font-size:2.1rem;font-weight:800;margin:.55rem 0 .6rem}
 .feature ul{margin:.9rem 0 1.2rem;padding-left:1.2rem}.feature li{margin:.3rem 0}.feature li::marker{color:var(--orange)}
+.why{margin-top:.8rem}
 .links{display:flex;flex-wrap:wrap;gap:.75rem 1.25rem;align-items:center}
 .status{display:inline-block;font-size:.98rem;font-weight:600;line-height:1.4;padding:.1rem .6rem;border-radius:.3rem;background:#ffffff1f}
 .tint .status{background:#fff4e2}.status.live{background:#8bd450;color:#1c2b0c}

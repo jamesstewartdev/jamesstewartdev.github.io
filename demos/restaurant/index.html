@@ -1,48 +1,42 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Copper Skillet Supper House</title>
-<meta name="description" content="Demo restaurant website: menu, hours, directions and tap-to-call.">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Shrikhand&family=Figtree:wght@400;600;800&display=swap" rel="stylesheet">
+<html lang="en"><head><!-- Copyright (c) 2026 James Stewart. All rights reserved. --><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Copper Skillet Supper House</title><meta name="description" content="Demo restaurant website: build an order, see what's sold out, and check if it's open now.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Shrikhand&family=Figtree:wght@400;600;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="../kit.css">
 <style>
-:root{color-scheme:light;--sun:#ffc933;--plum:#33142f;--red:#d6262b;--milk:#fffaf0}
-*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:72px}
-body{margin:0;background:var(--milk);color:var(--plum);font:17px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
-h1,h2{font-family:Shrikhand,Georgia,serif;font-weight:400;line-height:1.05;margin:0}
-h1{font-size:clamp(38px,6.2vw,68px)}h2{font-size:clamp(32px,4.4vw,48px)}h3{margin:0;font-size:18px}
-p{margin:0;max-width:60ch}a{color:inherit}
-.demo{background:var(--plum);color:#fff;text-align:center;font-size:14px;padding:8px 16px}.demo+*{position:relative}
-.band{padding:clamp(36px,5vw,72px) max(5vw,16px)}.in{max-width:1180px;margin:auto}
-nav{background:var(--sun);padding:12px max(5vw,16px);display:flex;gap:8px 22px;align-items:center;flex-wrap:wrap;font-weight:600}
-nav b{font:400 22px Shrikhand,serif;margin-right:auto}nav a{padding:10px 0;text-decoration:none}nav a:hover{text-decoration:underline}
-.hero{background:var(--sun);overflow:hidden;padding-top:12px}.hero .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:32px;align-items:center}
-.hero p{margin:18px 0 24px;font-size:19px}.hero svg{width:100%;height:auto;display:block}
-.btn{display:inline-flex;align-items:center;min-height:50px;padding:0 24px;border-radius:999px;background:var(--red);color:#fff;font-weight:800;text-decoration:none;border:0;font-size:17px;cursor:pointer}
-.btn.alt{background:var(--plum)}.row{display:flex;gap:12px;flex-wrap:wrap}
-#open{display:inline-block;background:#fff;border-radius:999px;padding:8px 16px;font-weight:800;margin-bottom:18px}
-.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:22px 0}.tabs button{min-height:46px;padding:0 20px;border-radius:999px;border:2px solid var(--plum);background:none;color:var(--plum);font:800 16px Figtree,sans-serif;cursor:pointer}.tabs [aria-selected=true]{background:var(--plum);color:#fff}
-.menu{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:0 48px;list-style:none;margin:0;padding:0}
-.menu li{padding:16px 0;border-bottom:2px dotted #c9b8bf;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 16px}.menu b{font-size:18px}.menu span{grid-column:1;color:#6a4d66;font-size:16px}.menu i{font-style:normal;font-weight:800;color:var(--red)}
-.special{background:var(--red);color:#fff}.special .in{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:16px 36px;align-items:center}.price{font:400 60px/1 Shrikhand,serif;color:var(--sun)}
-.visit{background:var(--plum);color:#fff}.visit .in{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:36px}
-table{border-collapse:collapse;width:100%;margin-top:14px}td{padding:8px 0;border-bottom:1px solid #6b4666}td+td{text-align:right}.today{color:var(--sun);font-weight:800}
-footer{padding:24px max(5vw,16px) 90px;font-size:15px;text-align:center}
-.bar{display:none}:focus-visible{outline:3px solid #1b6fd0;outline-offset:3px}
-@media(max-width:760px){nav b{flex-basis:100%}.hero .in,.special .in{grid-template-columns:minmax(0,1fr)}nav a{font-size:16px}.bar{display:grid;grid-template-columns:1fr 1fr;position:fixed;inset:auto 0 0;z-index:9}.bar a{background:var(--red);color:#fff;text-align:center;padding:16px;font-weight:800;text-decoration:none}.bar a+a{background:var(--plum)}}
+:root{color-scheme:light;--sun:#ffc933;--plum:#33142f;--red:#cf2329;--milk:#fffaf0;--kb:var(--red);--kt:#fff;--kp:var(--milk);--ki:var(--plum)}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:80px}body{margin:0;background:var(--milk);color:var(--plum);font:17px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:Shrikhand,Georgia,serif;font-weight:400;line-height:1.05;margin:0;text-wrap:balance}h1{font-size:clamp(42px,6vw,82px)}h2{font-size:clamp(34px,4.6vw,56px)}p{margin:0;max-width:60ch}a{color:inherit}
+.band{padding:clamp(44px,6vw,88px) max(5vw,16px)}.in{max-width:1240px;margin:auto}
+nav{position:sticky;top:0;z-index:5;background:var(--sun);padding:10px max(5vw,16px);display:flex;gap:4px 24px;align-items:center;font-weight:700}nav b{font:400 24px Shrikhand,serif;margin-right:auto}nav a{padding:10px 0;text-decoration:none}nav a:hover{text-decoration:underline}
+.hero{background:var(--sun);position:relative;overflow:hidden;padding:clamp(20px,4vw,56px) max(5vw,16px) clamp(60px,9vw,130px)}.hero .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:20px;align-items:center}
+.hero::before{content:"";position:absolute;inset:-60% -40%;background:repeating-conic-gradient(from 0deg at 68% 52%,#ffd75c 0 7deg,transparent 7deg 14deg);animation:turn 90s linear infinite}.hero .in{position:relative}.hero p{margin:20px 0 26px;font-size:20px}
+.hero svg{width:116%;height:auto;display:block;margin-right:-16%;overflow:visible}.steam path{stroke-dasharray:60 160;animation:steam 3.4s ease-in-out infinite}.steam path:nth-child(2){animation-delay:.9s}.steam path:nth-child(3){animation-delay:1.7s}
+.pan{transform-origin:45% 60%;animation:shake 5s ease-in-out infinite}.pop circle{animation:pop 1.6s ease-out infinite}.pop circle:nth-child(2n){animation-delay:.5s}.pop circle:nth-child(3n){animation-delay:1s}
+.edge{position:absolute;left:0;right:0;bottom:-1px;width:100%;height:clamp(28px,5vw,64px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;border-radius:999px;background:var(--red);color:#fff;font:800 17px Figtree,sans-serif;text-decoration:none;border:0;cursor:pointer;transition:transform .15s}.btn:hover{transform:translateY(-2px) rotate(-1deg)}.btn.alt{background:var(--plum)}.row{display:flex;gap:12px;flex-wrap:wrap}
+#open{display:inline-flex;gap:10px;align-items:center;background:#fff;border-radius:999px;padding:8px 18px;font-weight:800;margin-bottom:20px}#open::before{content:"";width:12px;height:12px;border-radius:50%;background:#a33}#open.on::before{background:#1f9d4d;animation:pulse 1.8s infinite}
+.tape{background:var(--red);color:#fff;overflow:hidden;white-space:nowrap;font:400 clamp(24px,3vw,38px)/1 Shrikhand,serif;padding:18px 0}.tape div{display:inline-block;animation:slide 26s linear infinite}.tape span{margin:0 26px}.tape span:nth-child(2n){color:var(--sun)}
+.order{display:grid;grid-template-columns:minmax(0,1fr) 350px;gap:clamp(24px,4vw,56px);align-items:start;margin-top:26px}.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+.tabs button{min-height:46px;padding:0 20px;border-radius:999px;border:2px solid var(--plum);background:none;color:var(--plum);font:800 16px Figtree,sans-serif;cursor:pointer}.tabs [aria-selected=true]{background:var(--plum);color:#fff}
+#list{list-style:none;margin:0;padding:0}#list li{display:grid;grid-template-columns:minmax(0,1fr) auto 52px;gap:4px 16px;align-items:center;padding:16px 0;border-bottom:2px dotted #c9b8bf;animation:drop .4s backwards}#list b{font-size:20px;display:block}#list span{color:#6a4d66;font-size:16px}#list i{font:400 22px Shrikhand,serif;color:var(--red)}
+.add{width:52px;height:52px;border-radius:50%;border:0;background:var(--sun);color:var(--plum);font:800 26px/1 Figtree,sans-serif;cursor:pointer;transition:transform .15s}.add:hover{transform:scale(1.1) rotate(90deg)}.out b,.out i{text-decoration:line-through;opacity:.5}.out .add{background:#e7dde4;cursor:not-allowed;font-size:12px;transform:none}
+.sw{display:flex;gap:12px;align-items:center;margin-top:20px;font-weight:600;cursor:pointer}.sw input{width:24px;height:24px;accent-color:var(--red)}.owner{outline:3px dashed var(--red);outline-offset:14px;border-radius:4px}
+.tray{position:sticky;top:90px;background:var(--plum);color:#fff;border-radius:22px;padding:24px}.tray h3{font:400 26px Shrikhand,serif;margin:0 0 8px}.tray ul{list-style:none;margin:0;padding:0}.tray li{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px solid #6b4666}.tray li button{background:none;border:0;color:var(--sun);font:600 15px Figtree,sans-serif;min-width:44px;min-height:32px;cursor:pointer}
+.sum{display:flex;justify-content:space-between;font:400 34px Shrikhand,serif;margin:16px 0;color:var(--sun)}.tray .btn{width:100%}.tray p{font-size:15px;margin-top:12px}.bump{animation:bump .35s}
+.visit{background:var(--red);color:#fff}.visit .in{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:44px}table{border-collapse:collapse;width:100%;margin-top:14px}td{padding:9px 0;border-bottom:1px solid #ffffff50}td+td{text-align:right}.today{color:#ffe07a;font-weight:800}
+footer{background:var(--plum);color:#fff;padding:30px max(5vw,16px) 100px;font-size:15px}.bar{display:none}:focus-visible{outline:3px solid #1b6fd0;outline-offset:3px}
+@keyframes turn{to{transform:rotate(360deg)}}@keyframes steam{0%{stroke-dashoffset:60;opacity:0}40%{opacity:.9}100%{stroke-dashoffset:-150;opacity:0}}@keyframes shake{0%,86%,100%{transform:none}89%{transform:rotate(-2deg) translateY(-6px)}93%{transform:rotate(1.5deg)}96%{transform:rotate(-.8deg)}}
+@keyframes pop{0%{transform:none;opacity:0}20%{opacity:1}100%{transform:translateY(-46px);opacity:0}}@keyframes pulse{50%{box-shadow:0 0 0 7px #1f9d4d33}}@keyframes slide{to{transform:translateX(-50%)}}@keyframes drop{from{opacity:0;transform:translateY(14px)}}@keyframes bump{50%{transform:scale(1.03)}}
+@media(max-width:860px){.hero .in,.order{grid-template-columns:minmax(0,1fr)}.hero svg{width:108%}.tray{position:static}}@media(max-width:760px){nav a{font-size:15px}nav b{font-size:20px}.bar{display:grid;grid-template-columns:1fr 1fr;position:fixed;inset:auto 0 0;z-index:9}.bar a{background:var(--red);color:#fff;text-align:center;padding:16px;font-weight:800;text-decoration:none}.bar a+a{background:var(--plum)}}
 </style></head><body>
-<div class="demo">Demo website. This restaurant, its menu and its phone number are made up.</div>
-<nav><b>Copper Skillet</b><a href="#menu">Menu</a><a href="#visit">Hours and directions</a></nav>
-<header class="hero band"><div class="in"><div>
-<div id="open" role="status">Open Tuesday to Sunday</div>
-<h1>Supper like somebody's waiting on you</h1>
-<p>Skillet chicken, slow beans and cornbread with a proper crust. Dine in, or call ahead and we'll have it hot.</p>
-<div class="row"><a class="btn" href="tel:+19315550142">Call (931) 555-0142</a><a class="btn alt" href="#menu">See the menu</a></div></div>
+<nav><b data-name>Copper Skillet</b><a href="#menu">Order</a><a href="#visit">Hours</a></nav>
+<header class="hero"><div class="in"><div><div id="open" role="status">Open Tuesday to Sunday</div><h1>Supper like somebody's waiting on you</h1><p>Skillet chicken, slow beans and cornbread with a proper crust. Dine in, or order ahead and we'll have it hot.</p><div class="row"><a class="btn" href="#menu">Start an order</a><a class="btn alt" href="tel:+19315550142">Call (931) 555-0142</a></div></div>
 <svg viewBox="0 0 600 470" role="img" aria-label="A cast iron skillet of cornbread and fried eggs on a red checked cloth">
 <defs><pattern id="ck" width="60" height="60" patternUnits="userSpaceOnUse" patternTransform="rotate(-9)"><path fill="#fff" d="M0 0h60v60H0z"/><path fill="#d6262b" opacity=".55" d="M0 0h30v60H0z"/><path fill="#d6262b" opacity=".55" d="M0 0h60v30H0z"/></pattern>
 <radialGradient id="ir" cx=".4" cy=".35"><stop stop-color="#54505c"/><stop offset="1" stop-color="#262330"/></radialGradient><linearGradient id="cb" x2="1" y2="1"><stop stop-color="#ffd765"/><stop offset="1" stop-color="#e58f1e"/></linearGradient></defs>
 <path d="M30 110Q300 20 580 90L600 400Q320 480 10 420Z" fill="url(#ck)"/>
 <ellipse cx="275" cy="300" rx="205" ry="140" fill="#33142f" opacity=".28"/>
-<path d="M420 190L560 96Q592 82 596 110Q598 128 576 140L446 236Z" fill="#2d2937"/><ellipse cx="566" cy="116" rx="13" ry="9" fill="#d98a8c"/>
+<g class="pan"><path d="M420 190L560 96Q592 82 596 110Q598 128 576 140L446 236Z" fill="#2d2937"/><ellipse cx="566" cy="116" rx="13" ry="9" fill="#d98a8c"/>
 <ellipse cx="262" cy="262" rx="205" ry="150" fill="url(#ir)"/><ellipse cx="262" cy="254" rx="180" ry="127" fill="#1b1922"/>
 <path d="M100 235Q130 138 262 133L262 254L128 326Q92 288 100 235Z" fill="url(#cb)"/><path d="M262 133L262 254L128 326L132 340L274 264V134Z" fill="#b9650f"/>
 <path d="M118 232Q146 160 240 151" stroke="#fff0b0" stroke-width="7" fill="none" stroke-linecap="round" opacity=".8"/>
@@ -51,25 +45,24 @@ footer{padding:24px max(5vw,16px) 90px;font-size:15px;text-align:center}
 <circle cx="342" cy="208" r="28" fill="#ffb81c"/><path d="M326 198q8-14 24-12" stroke="#fff" stroke-width="6" fill="none" stroke-linecap="round"/>
 <path d="M214 306q34-34 84-20 50 6 48 42-10 34-62 36-60 4-78-20-8-20 8-38z" fill="#fff"/><path d="M346 328q-10 34-62 36-60 4-78-20 60 18 104 2 26-8 36-18z" fill="#dfe0ec"/><circle cx="276" cy="322" r="25" fill="#ffb81c"/><path d="M262 313q7-12 21-10" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round"/>
 <g stroke="#3f9b46" stroke-width="7" stroke-linecap="round"><path d="M370 290l18 8M392 272l10 14M356 312l16-6"/></g>
-<g fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round" opacity=".75"><path d="M190 110q-22-28 0-52t0-46"/><path d="M262 100q-22-28 0-52t0-46"/><path d="M334 110q-22-28 0-52t0-46"/></g></svg>
-</div></header>
-<main><section class="special band"><div class="in"><div class="price">$12</div><div><h2 id="sp">Skillet chicken plate</h2><p>Today's special, with two sides and cornbread. Served until it runs out.</p></div><a class="btn alt" href="tel:+19315550142">Hold me a plate</a></div></section>
-<section class="band" id="menu"><div class="in"><h2>The menu</h2><div class="tabs" role="tablist" aria-label="Menu sections"></div><ul class="menu" id="list"></ul></div></section>
-<section class="visit band" id="visit"><div class="in"><div><h2>Hours</h2><table id="hrs"></table></div><div><h2>Find us</h2><p style="margin:14px 0 20px">100 Example Street<br>On the square, with free parking out back.</p><a class="btn" id="dir" href="https://www.google.com/maps" target="_blank" rel="noopener">Get directions</a></div><div><h2>Big group?</h2><p style="margin:14px 0 20px">We seat up to 24 in the back room. Call a day ahead so we can put enough beans on.</p><a class="btn" href="tel:+19315550142">Call about a group</a></div></div></section></main>
-<footer>Copper Skillet Supper House is a made-up business, used to show what a small restaurant website can do.</footer>
-<div class="bar"><a href="tel:+19315550142">Call</a><a href="#menu">Menu</a></div>
-<script>{
+<g class="pop" fill="#ffe28a"><circle cx="170" cy="330" r="4"/><circle cx="210" cy="350" r="3"/><circle cx="240" cy="190" r="3"/><circle cx="400" cy="300" r="4"/><circle cx="420" cy="250" r="3"/><circle cx="330" cy="370" r="4"/><circle cx="150" cy="300" r="3"/></g></g><g class="steam" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round" opacity=".75"><path d="M190 110q-22-28 0-52t0-46"/><path d="M262 100q-22-28 0-52t0-46"/><path d="M334 110q-22-28 0-52t0-46"/></g></svg></div><svg class="edge" viewBox="0 0 1200 60" preserveAspectRatio="none" aria-hidden="true" style="margin:0;width:100%"><path fill="#cf2329" d="M0 60V26q50 34 100 0t100 0 100 0 100 0 100 0 100 0 100 0 100 0 100 0 100 0 100 0 100 0V60z"/></svg></header>
+<div class="tape" aria-label="Today's specials: skillet chicken plate $12, peach cobbler $6"><div aria-hidden="true" id="tape"></div></div>
+<main><section class="band" id="menu"><div class="in"><h2>Build your supper</h2><div class="order"><div><div class="tabs" role="tablist" aria-label="Menu sections"></div><ul id="list"></ul><label class="sw"><input type="checkbox" id="own">Try it as the owner: tap an item to mark it sold out</label></div>
+<aside class="tray" aria-live="polite"><h3>Your tray</h3><ul id="tray"></ul><div class="sum"><span>Total</span><span id="tot">$0</span></div><button class="btn" id="go">Send my order</button><p id="ok">Pay when you pick up.</p></aside></div></div></section>
+<section class="visit band" id="visit"><div class="in"><div data-r><h2>Hours</h2><table id="hrs"></table></div><div data-r><h2>Find us</h2><p style="margin:14px 0 20px">100 Example Street, on the square. Free parking out back.</p><a class="btn alt" href="https://www.google.com/maps" target="_blank" rel="noopener">Get directions</a></div><div data-r><h2>Big group?</h2><p style="margin:14px 0 20px">We seat up to 24 in the back room. Call a day ahead so we can put enough beans on.</p><a class="btn alt" href="tel:+19315550142">Call about a group</a></div></div></section></main>
+<footer><b data-name>Copper Skillet</b> is a made-up business, used to show what a restaurant website can do.</footer><div class="bar"><a href="tel:+19315550142">Call</a><a href="#menu">Order</a></div>
+<script src="../kit.js"></script><script>{
 // Everything an owner changes lives here.
-const HOURS=[null,null,[11,20],[11,20],[11,20],[11,21],[11,21]]; HOURS[0]=[11,15]; // Sunday first, 24-hour clock
-const MENU={Plates:[["Skillet chicken","Half a bird, crisp skin, two sides","$14"],["Pinto beans and greens","Slow-cooked, with chow-chow","$9"],["Catfish","Cornmeal crust, slaw and hushpuppies","$15"],["Pork chop","Pan gravy, two sides","$15"]],
-Sides:[["Cornbread","Baked in the skillet, with butter","$3"],["Fried okra","","$4"],["Mashed potatoes","Lumps left in on purpose","$4"],["Mac and cheese","Crust on top","$5"]],
-Sweets:[["Peach cobbler","Add ice cream for $2","$6"],["Chess pie","","$5"],["Banana pudding","","$5"]],Drinks:[["Sweet or unsweet tea","Free refills","$3"],["Coffee","","$2"],["Fresh lemonade","","$4"]]};
-const D=["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],$=s=>document.querySelector(s),t=h=>(h%12||12)+(h<12?" AM":" PM");
-const tabs=$(".tabs"),list=$("#list");
-const show=k=>{list.innerHTML=MENU[k].map(([n,d,p])=>`<li><b>${n}</b><i>${p}</i>${d?`<span>${d}</span>`:""}</li>`).join("");tabs.querySelectorAll("button").forEach(b=>b.setAttribute("aria-selected",b.textContent===k))};
-Object.keys(MENU).forEach(k=>{const b=document.createElement("button");b.role="tab";b.textContent=k;b.onclick=()=>show(k);tabs.append(b)});show("Plates");
-const now=new Date(new Date().toLocaleString("en-US",{timeZone:"America/Chicago"})),d=now.getDay(),h=now.getHours()+now.getMinutes()/60;
-$("#hrs").innerHTML=[1,2,3,4,5,6,0].map(i=>`<tr class="${i===d?"today":""}"><td>${D[i]}</td><td>${HOURS[i]?t(HOURS[i][0])+" to "+t(HOURS[i][1]):"Closed"}</td></tr>`).join("");
-let msg;const o=HOURS[d];if(o&&h>=o[0]&&h<o[1])msg="Open now until "+t(o[1]);else{let k=0;while(k<8){const x=HOURS[(d+k)%7];if(x&&(k||h<x[0])){msg="Closed now. Opens "+(k===0?"today":k===1?"tomorrow":D[(d+k)%7])+" at "+t(x[0]);break}k++}}
-$("#open").textContent=msg;
+const HOURS=[[11,15],null,[11,20],[11,20],[11,20],[11,21],[11,21]];
+const MENU={Plates:[["Skillet chicken","Half a bird, crisp skin, two sides",14],["Pinto beans and greens","Slow-cooked, with chow-chow",9],["Catfish","Cornmeal crust, slaw and hushpuppies",15],["Pork chop","Pan gravy, two sides",15]],Sides:[["Cornbread","Baked in the skillet, with butter",3],["Fried okra","Cut and breaded this morning",4],["Mashed potatoes","Lumps left in on purpose",4],["Mac and cheese","Crust on top",5]],Sweets:[["Peach cobbler","Add ice cream for $2",6],["Chess pie","One slice, or don't share",5],["Banana pudding","With real wafers",5]],Drinks:[["Sweet or unsweet tea","Free refills",3],["Coffee","Hot, black, constant",2],["Fresh lemonade","Squeezed to order",4]]};
+const out=new Set(["Catfish"]),cart={"Skillet chicken":1,"Cornbread":1},$=s=>document.querySelector(s),price={},E=Kit.el;let cur="Plates",owner=false;
+Object.values(MENU).flat().forEach(x=>price[x[0]]=x[2]);Kit.name("Copper Skillet");
+const T=$("#tape"),bits=["Skillet chicken plate, $12 today","Beans on since 6 AM","Peach cobbler, $6","Cornbread every 20 minutes"];for(let k=0;k<4;k++)bits.forEach(b=>T.append(E("span","",b)));
+function menu(){const l=$("#list");l.textContent="";MENU[cur].forEach(([n,d,p],i)=>{const li=E("li",out.has(n)?"out":""),t=E("div"),b=E("button","add",out.has(n)&&!owner?"Sold out":owner?(out.has(n)?"Undo":"Stop"):"+");li.style.animationDelay=i*60+"ms";t.append(E("b","",n),E("span","",d));if(owner)b.style.fontSize="13px";b.setAttribute("aria-label",(owner?(out.has(n)?"Back on the menu: ":"Mark sold out: "):"Add ")+n);b.disabled=out.has(n)&&!owner;
+  b.onclick=()=>{if(owner){out.has(n)?out.delete(n):(out.add(n),delete cart[n]);menu();tray()}else{cart[n]=(cart[n]||0)+1;tray()}};li.append(t,E("i","","$"+p),b);l.append(li)});document.querySelectorAll(".tabs button").forEach(b=>b.setAttribute("aria-selected",b.textContent===cur))}
+function tray(){const u=$("#tray");u.textContent="";let s=0;const k=Object.keys(cart);k.forEach(n=>{s+=cart[n]*price[n];const li=E("li"),b=E("button","","Remove");b.setAttribute("aria-label","Remove one "+n);b.onclick=()=>{if(--cart[n]<1)delete cart[n];tray()};li.append(E("span","",cart[n]+" "+n),b);u.append(li)});if(!k.length)u.append(E("li","","Nothing yet. The chicken is a good start."));$("#tot").textContent="$"+s;const t=$(".tray");t.classList.remove("bump");void t.offsetWidth;t.classList.add("bump")}
+Object.keys(MENU).forEach(k=>{const b=E("button","",k);b.setAttribute("role","tab");b.onclick=()=>{cur=k;menu()};$(".tabs").append(b)});
+$("#own").onchange=e=>{owner=e.target.checked;$("#list").classList.toggle("owner",owner);menu()};$("#go").onclick=()=>$("#ok").textContent=Object.keys(cart).length?Kit.sent:"Add something first.";menu();tray();
+const H=Kit.hours(HOURS);$("#open").textContent=H.msg;$("#open").classList.toggle("on",H.open);Kit.table($("#hrs"),H.rows);
+Kit.chat({hi:"Hey there. Ask about hours, the menu, allergies or big groups.",qa:[["Are you open?",/open|hour|close|when/i,()=>Kit.hours(HOURS).msg+"."],["What's sold out?",/sold|out of|left/i,()=>out.size?"Sold out right now: "+[...out].join(", ")+".":"Nothing is sold out right now."],["What's good here?",/good|best|recommend|special/i,"The skillet chicken plate is $12 today with two sides and cornbread.",["Add it to an order","#menu"]],["Big group?",/group|party|reserv|table|seat/i,"The back room seats 24. Call a day ahead at (931) 555-0142."],["",/allerg|gluten|vegan|vegetarian|nut/i,"Please call (931) 555-0142 about allergies, so a person in the kitchen can answer."],["",/where|address|park|direction/i,"100 Example Street, on the square. Park free out back."],["",/deliver|order|pickup|takeout/i,"Order ahead for pickup and pay when you get here.",["Start an order","#menu"]],["",/menu|price|cost|chicken|bean|catfish|pie/i,()=>"Plates run $9 to $15. Sides are $3 to $5.",["See the menu","#menu"]]]});Kit.reveal();
 }</script></body></html>
