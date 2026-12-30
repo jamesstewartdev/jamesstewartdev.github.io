@@ -13,7 +13,7 @@ const fo=new IntersectionObserver(es=>es.forEach(e=>{e.isIntersecting?seen.add(e
 const shop=$('.shop');let w,visible=true;
 if(shop){
   w=new Workshop(shop);const stage=$('.stage'),bub=$('.bubble'),met=new Set;let from=0,timer;
-  const centre=()=>{stage.scrollLeft=(stage.scrollWidth-stage.clientWidth)/2};centre();
+  const centre=()=>{const over=stage.scrollWidth-stage.clientWidth;stage.scrollLeft=over/2;$('.met span').textContent=over>20?'Swipe and tap the crew.':'Say hi to the crew.'};centre();
   let wide=innerWidth;addEventListener('resize',()=>{if(innerWidth==wide)return;wide=innerWidth;w.size();centre();bub.hidden=true});
   new IntersectionObserver(([e])=>{visible=e.isIntersecting;w.run(visible&&!still&&!document.hidden)}).observe(shop);
   const say=el=>{
