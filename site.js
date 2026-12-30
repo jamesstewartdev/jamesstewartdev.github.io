@@ -44,9 +44,10 @@ if(par){
 
 // slide-in, menu marker, dialog, copy
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('seen');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});
-$$('.shelf li,.feature,.bench li,.site,.tools li,.board li,.steps li').forEach(el=>{if(el.getBoundingClientRect().top>innerHeight){el.classList.add('in');io.observe(el)}});
+$$('.shelf li,.feature,.bench li,.site,.demos li,.board li,.steps li').forEach(el=>{if(el.getBoundingClientRect().top>innerHeight){el.classList.add('in');io.observe(el)}});
 const links=$$('nav a[href^="#"]'),spy=new IntersectionObserver(es=>es.forEach(e=>{const a=links.find(a=>a.hash=='#'+e.target.id);if(a)a.classList.toggle('now',e.isIntersecting)}),{rootMargin:'-45% 0px -50% 0px'});links.forEach(a=>{const s=$(a.hash);if(s)spy.observe(s)});
 $$('[data-open]').forEach(b=>b.addEventListener('click',()=>$('#'+b.dataset.open).showModal()));
+$$('[data-mail]').forEach(b=>b.addEventListener('click',e=>{const d=$('#mail');if(!d)return;e.preventDefault();b.closest('dialog')?.close();const s=encodeURIComponent(b.dataset.mail||'');$('[data-gmail]').href='https://mail.google.com/mail/?view=cm&fs=1&to=jamesdavinstewart@gmail.com'+(s&&'&su='+s);$('[data-app]').href='mailto:jamesdavinstewart@gmail.com'+(s&&'?subject='+s);d.showModal()}));
 $$('dialog').forEach(d=>d.addEventListener('click',e=>{if(e.target==d)d.close()}));
 $$('[data-copy]').forEach(b=>b.addEventListener('click',async()=>{const t=b.textContent;try{await navigator.clipboard.writeText(b.dataset.copy);b.textContent='Copied'}catch{b.textContent=b.dataset.copy}setTimeout(()=>{b.textContent=t},2500)}));
 addEventListener('contextmenu',e=>{if(e.target.closest('img,video,canvas,figure,.frame,.shop'))e.preventDefault()});
