@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Software · James Stewart</title>
-<meta name="description" content="28 tools by James Stewart, from small scripts to full apps, and how each one works.">
+<meta name="description" content="30 tools by James Stewart, from small scripts to full apps, and how each one works.">
 <link rel="canonical" href="https://jamesstewartdev.github.io/software.html">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Software · James Stewart">
-<meta property="og:description" content="28 tools by James Stewart, from small scripts to full apps, and how each one works.">
+<meta property="og:description" content="30 tools by James Stewart, from small scripts to full apps, and how each one works.">
 <meta property="og:url" content="https://jamesstewartdev.github.io/software.html">
 <meta property="og:image" content="https://jamesstewartdev.github.io/img/share.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -17,7 +17,7 @@
 <link rel="icon" href="img/icon.svg?2" type="image/svg+xml">
 <link rel="apple-touch-icon" href="img/icon-180.png">
 <link rel="preload" href="fonts/Gabarito.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?10">
+<link rel="stylesheet" href="style.css?11">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -29,7 +29,7 @@
 <main id="main">
 <section class="wrap">
   <h1>Software and scripts</h1>
-  <p class="lead">28 tools, from small scripts to full apps. Most began as fixes for my own problems.</p>
+  <p class="lead">30 tools, from small scripts to full apps. Most began as fixes for my own problems.</p>
   <h2 class="group">Assistants and search</h2>
   <dl class="scripts">
     <div><dt>Desktop assistant<span>Python, SQLite, OpenRouter</span></dt><dd>Runs an LLM tool-calling loop over 65 tools that read and control other local apps through their APIs. Read tools run on their own, and any tool that changes something waits for approval. Keeps long-term memory in SQLite.</dd></div>
@@ -44,8 +44,9 @@
   <h2 class="group">Data and research</h2>
   <dl class="scripts">
     <div><dt>Video transcript library<span>Python, SQLite FTS5, yt-dlp, Whisper</span></dt><dd>Pulls captions from videos, playlists and channels, and falls back to Whisper speech-to-text when there are none. Full-text search returns timestamped hits. Also groups claims by how many creators agree.</dd></div>
+    <div><dt>Short video notes<span>Python, yt-dlp, Whisper, OCR</span></dt><dd>Turns short videos into searchable notes with the speech, the on-screen text and key frames. A filter skips videos that don't match a list of interests.</dd></div>
     <div><dt>Web research crawler<span>Python standard library</span></dt><dd>Best-first crawler with parallel workers, a priority queue, per-site delays, page caps and robots.txt checks. Stores pages compressed and writes a report.</dd></div>
-    <div><dt>Data forecasting platform<span>Python, SQLite</span></dt><dd>Ingests about 965,000 match records and builds walk-forward rating models, so each result is predicted only from earlier data. Scored on hidden seasons, with 135 automated tests.</dd></div>
+    <div><dt>Data forecasting platform<span>Python, SQLite</span></dt><dd>Ingests about 965,000 match records and builds walk-forward rating models, so each result is predicted only from earlier data. Scored on hidden seasons, with 166 automated tests.</dd></div>
     <div><dt>Problem finder<span>Python, SQLite, Tkinter</span></dt><dd>Collects public posts, extracts the problems people describe with an LLM, groups repeats and scores each one as a product idea.</dd></div>
     <div><dt>Discord analytics bot<span>Python, asyncio, XGBoost</span></dt><dd>Syncs match data from an API, predicts results with an ensemble model that falls back to Elo ratings, and posts live updates to Discord.</dd></div>
     <div><dt>Market monitor<span>Python, SQLite, WebSockets</span></dt><dd>Watches live market data, filters events and tests exit rules in simulation. Logs every decision so results can be compared with chance.</dd></div>
@@ -66,9 +67,10 @@
   <h2 class="group">Developer, game and business tools</h2>
   <dl class="scripts">
     <div><dt>Unity code map<span>Python, JavaScript, 3d-force-graph</span></dt><dd>Parses C# scripts and asset GUIDs to build a dependency graph of a Unity project, then draws it in 3D and flags unused code. Caches each file so rescans only read changes. Never writes to the project.</dd></div>
+    <div><dt>Game asset library<span>Python, SQLite, Three.js</span></dt><dd>Catalogs the models, sounds, textures and scripts in every game project without moving them, with a preview for each type. Also searches free asset sites and shows the license and any problems before you pick. Has 35 automated tests.</dd></div>
     <div><dt>Website checker<span>Python standard library</span></dt><dd>Checks robots.txt, reads one home page and writes a plain-language HTML report on what to fix. Includes automated tests.</dd></div>
     <div><dt>Invoice tracker<span>Python, openpyxl</span></dt><dd>Generates an Excel workbook with formulas, dropdowns and conditional formatting that shows who owes money and who's late.</dd></div>
-    <div><dt>Business website demos<span>HTML, CSS, JavaScript</span></dt><dd>Three responsive sample sites for made-up businesses: a restaurant, a contractor and an auto shop.</dd></div>
+    <div><dt>Business website demos<span>HTML, CSS, JavaScript</span></dt><dd>Nine responsive sample sites for made-up businesses, including a restaurant, an auto shop, a salon and a motel.</dd></div>
   </dl>
 </section>
 </main>

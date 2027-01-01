@@ -78,7 +78,9 @@ nav a:hover,nav a.now{color:#fff;border-color:var(--orange)}
 .bench li{grid-column:span 2}.bench li:nth-child(-n+2){grid-column:span 3}
 .bench img,.bench video{border-radius:.5rem;width:100%;aspect-ratio:16/9;object-fit:cover}
 .bench .status{margin-top:.9rem}.bench h3{margin:.45rem 0 .1rem}.bench p:not(.status,.tech){margin-top:.35rem;color:#ecd6b8}.bench a{display:inline-block;margin-top:.35rem}
-.more{margin-top:2.25rem;max-width:50rem}
+.bench.four{grid-template-columns:repeat(4,minmax(0,1fr))}.bench.four li:nth-child(n){grid-column:auto}.bench.four img{aspect-ratio:63/50;display:block}.bench.four h3{margin-top:.8rem}.bench .cover{display:block;margin:0}
+.note{margin:-.9rem 0 1.5rem;max-width:50rem;color:#ecd6b8}
+.more{margin-top:2.25rem;max-width:50rem}.more.after{margin:1.5rem 0 3.5rem}
 
 .sites{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2.25rem 1.5rem}
 .site{color:var(--ink);text-decoration:none;display:block}.site>span:last-child{color:var(--soft);display:block}.site strong{font-size:1.4rem;display:block;margin-top:.85rem}.site:hover strong{color:var(--accent);text-decoration:underline}
@@ -131,7 +133,7 @@ h4{margin:0 0 .9rem;font-size:1.35rem;color:var(--accent)}
 @media (max-width:1000px){.shelf{grid-template-columns:repeat(2,minmax(0,1fr))}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:860px){nav{order:3;width:100%;overflow-x:auto;scrollbar-width:none;gap:.25rem 1.2rem}.bar{flex-wrap:wrap;gap:.3rem 1rem;padding-block:.55rem .3rem}html{scroll-padding-top:7rem}
 .intro,.feature,.feature.flip,.site.big,.about,.cols,.two{grid-template-columns:minmax(0,1fr)}.intro{align-items:start}.feature{gap:1.25rem}.feature.flip>video{order:0}.site.big .frame{grid-row:auto}.site.big strong{margin-top:.85rem}.about{gap:2.5rem}.about figure{max-width:18rem}
-.bench{grid-template-columns:repeat(2,minmax(0,1fr))}.bench li,.bench li:nth-child(-n+2){grid-column:auto}}
+.bench,.bench.four{grid-template-columns:repeat(2,minmax(0,1fr))}.bench li,.bench li:nth-child(-n+2){grid-column:auto}}
 @media (max-width:600px){body{font-size:1.0625rem}.bench,.sites,.demos,.scripts>div{grid-template-columns:minmax(0,1fr)}.shelf{grid-template-columns:minmax(0,1fr);gap:1.9rem}.shelf li{padding:0}.shelf h3::before{right:0}.steps{gap:1.5rem}
 .contact .wrap{flex-direction:column;align-items:flex-start;gap:1rem}.contact canvas{width:152px;height:144px}dialog{padding:1.4rem}dialog dl{grid-template-columns:minmax(0,1fr);gap:.1rem}dialog dd{margin-bottom:.7rem}.board li{max-width:none}}
 /* phones: everything in the menu fits, long lists become short rows or swipe cards */
@@ -144,7 +146,7 @@ nav{justify-content:space-between;gap:0;overflow:visible}nav a{font-size:clamp(.
 .bench,.demos,.sites{display:flex;gap:1rem;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:1.25rem;margin-inline:-1.25rem;padding:.3rem 1.25rem .5rem;scrollbar-width:none;overscroll-behavior-x:contain}
 .bench::-webkit-scrollbar,.demos::-webkit-scrollbar,.sites::-webkit-scrollbar{display:none}
 .bench li,.demos li,.site{flex:0 0 82%;min-width:0;scroll-snap-align:start}.site.big{display:block}.site.big strong{font-size:1.4rem;margin:.85rem 0 0}
-.js .bench .in,.js .demos .in,.js .sites .in{opacity:1;translate:0}
+.more.after{margin:1.1rem 0 2.75rem}.js .bench .in,.js .demos .in,.js .sites .in{opacity:1;translate:0}
 .more{margin-top:1.5rem}
 .chips{gap:.45rem}.chips li{padding:.3rem .6rem;font-size:1rem;gap:.4rem}
 .board{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.5rem .9rem}.board li{padding:1.2rem .85rem .8rem}.board h3{font-size:1.1rem}.board p:not(.kind){font-size:1rem}.board a{display:inline-block;padding:.35rem 0}}
